@@ -1,7 +1,7 @@
 {
   "id": "obsidian-mcp-justica50",
   "name": "MCP Justiça50",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "minAppVersion": "1.4.0",
   "description": "Conecta o Claude (Desktop e Code) ao seu vault do Obsidian por um servidor MCP local.",
   "author": "Justiça50",

@@ -1,6 +1,6 @@
 {
   "name": "obsidian-mcp-justica50",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Servidor MCP local que conecta o Claude ao vault do Obsidian",
   "main": "main.js",
   "scripts": {
